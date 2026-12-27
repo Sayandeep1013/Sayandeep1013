@@ -6,6 +6,16 @@
 
 <img align="right" width="160" src="https://user-images.githubusercontent.com/74038190/242390524-0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b.gif" alt="perfect loop">
 
+## Sayandeep Mondal · AI & Backend Engineer
+
+I build software that turns financial documents and video into searchable information. My work spans retrieval, model inference, API design and deployment. I use Python, TypeScript, PostgreSQL and AWS.
+
+### Selected projects
+
+- [ReelSharing](https://github.com/Sayandeep1013/ReelSharing) — Search video by what people say and what appears on screen. FastAPI queues transcription and frame analysis, then stores embeddings in pgvector.
+- [DocFlow](https://github.com/Sayandeep1013/DocFlow-AWS) — Turn PDFs into structured data with Textract and Bedrock. Terraform defines the AWS pipeline, including queues, job tracking and monitoring.
+- [BrainAI](https://github.com/Sayandeep1013/BrainAI) — Turn a short brief into a project plan. A Node.js service streams the evolving plan to the client using server-sent events.
+
 ## Technical Stack
 
 ### Languages
