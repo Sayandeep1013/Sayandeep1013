@@ -10,11 +10,20 @@
 
 I build software that turns financial documents and video into searchable information. My work spans retrieval, model inference, API design and deployment. I use Python, TypeScript, PostgreSQL and AWS.
 
-### Selected projects
+[Explore my portfolio](https://sayandeep1013.github.io/RepoLogs/)
+
+### AI and document processing
 
 - [ReelSharing](https://github.com/Sayandeep1013/ReelSharing) — Search video by what people say and what appears on screen. FastAPI queues transcription and frame analysis, then stores embeddings in pgvector.
 - [DocFlow](https://github.com/Sayandeep1013/DocFlow-AWS) — Turn PDFs into structured data with Textract and Bedrock. Terraform defines the AWS pipeline, including queues, job tracking and monitoring.
 - [BrainAI](https://github.com/Sayandeep1013/BrainAI) — Turn a short brief into a project plan. A Node.js service streams the evolving plan to the client using server-sent events.
+- [TomeVoice](https://github.com/Sayandeep1013/TomeVoice) — Read scanned books aloud offline. The Flutter app combines OCR with on-device speech synthesis in 42 languages.
+
+### Full-stack and infrastructure
+
+- [CanVas](https://github.com/Sayandeep1013/co-canvas) — Edit a document and sketch together in one room. Yjs handles concurrent edits and Cloudflare Durable Objects preserve the room after everyone leaves.
+- [DiscVault](https://github.com/Sayandeep1013/DiscVault) — Manage files from Windows, the web or a CLI. A shared TypeScript library checks each piece before rebuilding a download.
+- [ArenaFleet](https://github.com/Sayandeep1013/ArenaFleet) — Allocate a Kubernetes game server to each match and keep active sessions running while the fleet scales down.
 
 ## Technical Stack
 
