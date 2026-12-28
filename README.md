@@ -8,7 +8,6 @@
 
 ## Sayandeep Mondal · AI & Backend Engineer
 
-I build software that turns financial documents and video into searchable information. My work spans retrieval, model inference, API design and deployment. I use Python, TypeScript, PostgreSQL and AWS.
 
 [Explore my portfolio](https://sayandeep1013.github.io/RepoLogs/)
 
